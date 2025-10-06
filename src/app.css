@@ -1,0 +1,23 @@
+/* Basic reset and full-screen setup for 3D scenes */
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	height: 100%;
+	margin: 0;
+	padding: 0;
+	font-family:
+		system-ui,
+		-apple-system,
+		sans-serif;
+	background: #000;
+	overflow: hidden;
+}
+
+canvas {
+	display: block;
+	width: 100%;
+	height: 100%;
+}
